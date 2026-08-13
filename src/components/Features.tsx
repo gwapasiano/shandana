@@ -13,18 +13,13 @@ import {
   Heart,
   Star,
   Disc3,
-  Mic2,
   Zap,
   Clock,
-  CloudRain,
-  Sun,
   Wind,
   Snowflake,
   Droplets,
-  Gem,
   ScrollText,
   Type,
-  Quote,
 } from 'lucide-react';
 
 const eras = [

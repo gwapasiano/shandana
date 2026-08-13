@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { Award, Globe, Users, TrendingUp, Sparkles } from 'lucide-react';
+import { Award, Globe, Users, TrendingUp,} from 'lucide-react';
 
 const stats = [
   { icon: Award, value: '14', label: 'Grammy Awards', suffix: '+' },

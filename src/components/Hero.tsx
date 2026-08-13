@@ -76,7 +76,7 @@ const Hero = () => {
               <div className="relative w-full h-full rounded-[2.5rem] overflow-hidden border-[3px] border-white/80 shadow-[0_25px_80px_-20px_rgba(139,92,246,0.25)] bg-gradient-to-br from-fuchsia-100 via-violet-50 to-blue-100 group">
                 {
                   <img 
-                    src="/public/1.jpg" 
+                    src="/public/1p.jpg" 
                     alt="Taylor Swift" 
                     className="w-full h-full object-cover"
                   />
